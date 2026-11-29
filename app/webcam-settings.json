@@ -1,0 +1,85 @@
+﻿{
+    "version":  2,
+    "saved":  "2026-11-24 15:14:31",
+    "devices":  [
+                    {
+                        "name":  "Brio 90",
+                        "instanceId":  "USB\\VID_046D\u0026PID_0949\u0026MI_00\\7\u002616FFFBD2\u00260\u00260000",
+                        "path":  "\\\\?\\usb#vid_046d\u0026pid_0949\u0026mi_00#7\u002616fffbd2\u00260\u00260000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global",
+                        "props":  [
+                                      {
+                                          "ctrl":  0,
+                                          "id":  0,
+                                          "name":  "Яркость",
+                                          "value":  127,
+                                          "flags":  2,
+                                          "caps":  2
+                                      },
+                                      {
+                                          "ctrl":  0,
+                                          "id":  1,
+                                          "name":  "Контрастность",
+                                          "value":  128,
+                                          "flags":  2,
+                                          "caps":  2
+                                      },
+                                      {
+                                          "ctrl":  0,
+                                          "id":  3,
+                                          "name":  "Насыщенность",
+                                          "value":  128,
+                                          "flags":  2,
+                                          "caps":  2
+                                      },
+                                      {
+                                          "ctrl":  0,
+                                          "id":  4,
+                                          "name":  "Резкость",
+                                          "value":  128,
+                                          "flags":  2,
+                                          "caps":  2
+                                      },
+                                      {
+                                          "ctrl":  0,
+                                          "id":  7,
+                                          "name":  "Баланс белого",
+                                          "value":  5140,
+                                          "flags":  1,
+                                          "caps":  3
+                                      },
+                                      {
+                                          "ctrl":  0,
+                                          "id":  8,
+                                          "name":  "Компенсация засветки",
+                                          "value":  0,
+                                          "flags":  2,
+                                          "caps":  2
+                                      },
+                                      {
+                                          "ctrl":  0,
+                                          "id":  9,
+                                          "name":  "Усиление",
+                                          "value":  143,
+                                          "flags":  2,
+                                          "caps":  2
+                                      },
+                                      {
+                                          "ctrl":  0,
+                                          "id":  13,
+                                          "name":  "Частота линии питания",
+                                          "value":  1,
+                                          "flags":  0,
+                                          "caps":  0
+                                      },
+                                      {
+                                          "ctrl":  1,
+                                          "id":  4,
+                                          "name":  "Экспозиция",
+                                          "value":  -5,
+                                          "flags":  2,
+                                          "caps":  3
+                                      }
+                                  ]
+                    }
+                ]
+}
